@@ -1,0 +1,7 @@
+id = "eyescare-dark-vivid"
+name = "EyesCare: Dark Vivid"
+version = "0.0.1"
+schema_version = 1
+authors = ["usmandev24"]
+description = "Green EyesCare Theme."
+repository = "https://github.com/your-name/my-zed-extension"
